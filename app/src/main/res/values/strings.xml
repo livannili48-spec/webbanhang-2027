@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Luma3D</string>
+    <string name="nav_home">ໜ້າຫຼັກ</string>
+    <string name="nav_explore">ຄົ້ນຫາ</string>
+    <string name="nav_cart">ກະຕ່າ</string>
+    <string name="nav_orders">ຄຳສັ່ງຊື້</string>
+    <string name="nav_account">ບັນຊີ</string>
+    <string name="auth_title">ຊື້ເຄື່ອງ 3D ມີຊີວິດຊີວາ</string>
+    <string name="auth_subtitle">ຄົ້ນພົບໂທລະສັບ, ແຟຊັ່ນ, ເກີບ, ເຄື່ອງສຳອາງ ແລະ ຊຳລະຜ່ານ MoMo 3D ເປັນເງິນກີບຢ່າງວ່ອງໄວ.</string>
+    <string name="auth_google_button">ເຂົ້າສູ່ລະບົບດ້ວຍ Google</string>
+    <string name="auth_note">ບັນຊີ Google ໃຊ້ເພື່ອຊິ້ງກະຕ່າສິນຄ້າ, ລາຍການທີ່ມັກ, ຄຳສັ່ງຊື້ ແລະ ການຣີວິວຢ່າງປອດໄພ.</string>
+    <string name="payment_momo_demo_badge">ໂໝດຈຳລອງທີ່ປອດໄພ (Demo)</string>
+    <string name="cd_app_logo">ໂລໂກ້ແອັບ Luma3D</string>
+    <string name="cd_search">ຄົ້ນຫາສິນຄ້າ</string>
+    <string name="cd_notifications">ການແຈ້ງເຕືອນ</string>
+    <string name="cd_favorites">ລາຍການທີ່ມັກ</string>
+    <string name="cd_back">ກັບຄືນ</string>
+    <string name="cd_cart">ກະຕ່າສິນຄ້າ</string>
+    <string name="cd_delete">ລຶບ</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Luma3D",
+  "description": "ແອັບຊື້ເຄື່ອງອອນລາຍສະໄຕລ໌ 3D ພ້ອມກະຕ່າສິນຄ້າ, ລາຍການທີ່ມັກ, ການຣີວິວ ແລະ ຊຳລະເງິນ MoMo 3D, ໂອນເງິນ ແລະ COD ເປັນເງິນກີບ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
